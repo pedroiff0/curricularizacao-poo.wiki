@@ -12,7 +12,6 @@ A regra 5 é só pra evitar que joguem código no main que não está compilando
 
 ## Combinados
 
-- Uma issue aberta por pessoa de cada vez. Terminou, pode pegar outra.
 - O PR mexe só no que a issue pede. Precisa mudar a classe de outra pessoa? Comente na issue dela.
 - Depende de uma classe que ainda não está pronta? Use o que já existe no esqueleto e avise na issue.
 - Na revisão se confere: compila e está dentro da issue;
