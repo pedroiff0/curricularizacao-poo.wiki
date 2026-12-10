@@ -1,5 +1,7 @@
 # Diagrama de classes no Modelio
 
+Para quem quiser usar, uma opção de ferramenta (vista durante as aulas de Análise de Software Orientado à Objetos) é usar o Modelio. Não gere os códigos das classes para nenhum aluno, a implementação deve ser realizada pelo mesmo. 
+
 O diagrama de classes é entrega obrigatória e tem uma pessoa responsável (veja a issue). Não precisa desenhar à mão: o módulo **Java Designer** do Modelio gera o código a partir do modelo e atualiza o modelo a partir do código.
 
 ## Preparar (uma vez)
