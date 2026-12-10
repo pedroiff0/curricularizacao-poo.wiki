@@ -1,4 +1,4 @@
-# curricularizacao-poo
+# Trabalho Curricularização da Extensão de POO I
 
 Modelo de classes em Java do domínio da Cavil (coleta de leite). Atividade de Curricularização da Extensão, Programação Orientada a Objetos I. Entrega: 23/12/2026.
 
